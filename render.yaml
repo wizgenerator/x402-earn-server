@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: x402-earn-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /weather
+    envVars:
+      - key: EVM_ADDRESS
+        value: 0x01793D3a8023040EA8c6e277eCFfb1c77A70fbf2
+      - key: SVM_ADDRESS
+        value: DtGfQwnXAJUG58DUiFyyAtEn7KSdwS82uGMgMcvNQ4sb
+      - key: PORT
+        value: 4021
