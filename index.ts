@@ -86,6 +86,16 @@ app.use(
         tags: ["test", "deposit", "x402"],
         extensions: discovery({ ok: true, message: "deposit received" }),
       },
+      "GET /test/sol": {
+        accepts: [
+          { scheme: "exact", price: { amount: "10000000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+        ],
+        description: "Self-test endpoint to trigger x402 listing using wSOL",
+        mimeType: "application/json",
+        serviceName: "Self Test wSOL API",
+        tags: ["test", "wsol", "x402"],
+        extensions: discovery({ ok: true, message: "wSOL payment received" }),
+      },
     },
     new x402ResourceServer(facilitatorClient)
       .register("eip155:8453", new ExactEvmScheme())
@@ -149,6 +159,10 @@ app.get("/coin/price", async (req, res) => {
 
 app.get("/test/deposit", (_req, res) => {
   res.json({ ok: true, message: "deposit received", network: "solana", payTo: svmAddress });
+});
+
+app.get("/test/sol", (_req, res) => {
+  res.json({ ok: true, message: "wSOL payment received", network: "solana", payTo: svmAddress });
 });
 
 const port = Number(process.env.PORT || 4021);
