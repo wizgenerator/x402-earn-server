@@ -76,9 +76,9 @@ app.use(
       },
       "GET /test/deposit": {
         accepts: [
-          { scheme: "exact", price: "$1.00", network: "eip155:8453", payTo: evmAddress },
-          { scheme: "exact", price: { amount: "1000000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
-          { scheme: "exact", price: "$1.00", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: "$5.00", network: "eip155:8453", payTo: evmAddress },
+          { scheme: "exact", price: { amount: "5000000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: "$5.00", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "One-time $1 test deposit endpoint to verify x402 payout",
         mimeType: "application/json",
