@@ -31,6 +31,7 @@ app.use(
         accepts: [
           { scheme: "exact", price: "$0.01", network: "eip155:8453", payTo: evmAddress },
           { scheme: "exact", price: { amount: "10000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "100000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
           { scheme: "exact", price: "$0.01", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "Current weather-like sample data for agents",
@@ -43,6 +44,7 @@ app.use(
         accepts: [
           { scheme: "exact", price: "$0.02", network: "eip155:8453", payTo: evmAddress },
           { scheme: "exact", price: { amount: "20000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "200000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
           { scheme: "exact", price: "$0.02", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "Top 10 Hacker News stories with scores and URLs",
@@ -55,6 +57,7 @@ app.use(
         accepts: [
           { scheme: "exact", price: "$0.02", network: "eip155:8453", payTo: evmAddress },
           { scheme: "exact", price: { amount: "20000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "200000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
           { scheme: "exact", price: "$0.02", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "npm package download counts for the last week (pass ?package=name)",
@@ -67,6 +70,7 @@ app.use(
         accepts: [
           { scheme: "exact", price: "$0.02", network: "eip155:8453", payTo: evmAddress },
           { scheme: "exact", price: { amount: "20000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "200000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
           { scheme: "exact", price: "$0.02", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "Current crypto price from CoinGecko (pass ?coin=bitcoin or ?coin=solana)",
@@ -79,6 +83,7 @@ app.use(
         accepts: [
           { scheme: "exact", price: "$5.00", network: "eip155:8453", payTo: evmAddress },
           { scheme: "exact", price: { amount: "5000000", asset: "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", extra: { name: "USDT", symbol: "USDT", decimals: 6 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "5000000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
           { scheme: "exact", price: "$5.00", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
         ],
         description: "One-time $1 test deposit endpoint to verify x402 payout",
