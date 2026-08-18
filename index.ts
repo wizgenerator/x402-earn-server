@@ -70,6 +70,17 @@ app.use(
         tags: ["crypto", "price", "data"],
         extensions: discovery({ coin: "bitcoin", usd: 65000 }),
       },
+      "GET /test/deposit": {
+        accepts: [
+          { scheme: "exact", price: "$1.00", network: "eip155:8453", payTo: evmAddress },
+          { scheme: "exact", price: "$1.00", network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+        ],
+        description: "One-time $1 test deposit endpoint to verify x402 payout",
+        mimeType: "application/json",
+        serviceName: "Test Deposit API",
+        tags: ["test", "deposit", "x402"],
+        extensions: discovery({ ok: true, message: "deposit received" }),
+      },
     },
     new x402ResourceServer(facilitatorClient)
       .register("eip155:8453", new ExactEvmScheme())
@@ -129,6 +140,10 @@ app.get("/coin/price", async (req, res) => {
   } catch (e) {
     res.status(502).json({ error: "upstream failed", detail: String(e) });
   }
+});
+
+app.get("/test/deposit", (_req, res) => {
+  res.json({ ok: true, message: "deposit received", network: "solana", payTo: svmAddress });
 });
 
 const port = Number(process.env.PORT || 4021);
