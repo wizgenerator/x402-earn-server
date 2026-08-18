@@ -10,7 +10,7 @@ import { facilitator } from "@payai/facilitator";
 config();
 
 const evmAddress = process.env.EVM_ADDRESS as `0x${string}`;
-const svmAddress = process.env.SVM_ADDRESS;
+const svmAddress = "AV2xVZbHp3fJhCxXF6jTfMwaNgGouMkAPCAFWaYxVtPH";
 if (!evmAddress || !svmAddress) {
   console.error("Missing required environment variables");
   process.exit(1);
