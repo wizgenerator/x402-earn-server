@@ -11,6 +11,7 @@ config();
 
 const evmAddress = process.env.EVM_ADDRESS as `0x${string}`;
 const svmAddress = "AV2xVZbHp3fJhCxXF6jTfMwaNgGouMkAPCAFWaYxVtPH";
+const selfAddress = "DtGfQwnXAJUG58DUiFyyAtEn7KSdwS82uGMgMcvNQ4sb";
 if (!evmAddress || !svmAddress) {
   console.error("Missing required environment variables");
   process.exit(1);
@@ -88,7 +89,7 @@ app.use(
       },
       "GET /test/sol": {
         accepts: [
-          { scheme: "exact", price: { amount: "10000000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: svmAddress },
+          { scheme: "exact", price: { amount: "10000000", asset: "So11111111111111111111111111111111111111112", extra: { name: "Wrapped SOL", symbol: "wSOL", decimals: 9 } }, network: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", payTo: selfAddress },
         ],
         description: "Self-test endpoint to trigger x402 listing using wSOL",
         mimeType: "application/json",
